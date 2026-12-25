@@ -16,7 +16,7 @@ anlatılan, hangi kayıt kuruluşunu seçerseniz seçin sorulması gereken sorul
 Hazırlayan: [Alesta WEB](https://alestaweb.com) — 2004'ten beri haber yazılımı ve web
 yazılımı geliştiriyor.
 
-Son güncelleme: 2026-11-20
+Son güncelleme: 2026-12-25
 
 ---
 
@@ -178,6 +178,9 @@ Alan adı kaybetmenin en yaygın yolu kötü niyet değil, **unutmaktır**:
 - Bitiş tarihini işletmenin ortak takvimine ekleyin; yalnızca kayıt kuruluşunun e-postasına
   güvenmeyin.
 - Otomatik yenileme açıksa ödeme yönteminin geçerliliğini yılda bir kontrol edin.
+
+Süresi sonuna kadar yenilenmeyen `.tr` alan adının kullanımı **iki ay** durdurulur; bu sürede
+yenileme talebi gelmezse ad yeniden tahsise açılır. Ayrıntı: [süresi dolan alan adını geri alma](docs/suresi-dolan-alan-adi-geri-alma.md).
 
 Sahibi tarafından vazgeçilen (feragat edilen) `.tr` alan adı 2 ay kullanım dışı kalır; bu
 sürede sahibi yenileme talep edebilir, etmezse ad yeniden tahsise açılır. Bitiş sonrası
@@ -398,6 +401,7 @@ açıktır. En iyi koruma ise yine önleyicidir: markanızın önemli uzantılar
 
 ## 18. Makaleler
 
+- [Alan adınızın süresi doldu: geri alma adımları ve 10 sık hata](docs/suresi-dolan-alan-adi-geri-alma.md) — `.tr` ve genel uzantılarda süreler, ilk yapılacaklar, kontrol listesi
 - [E-postalarınız neden spam klasörüne düşüyor? Alan adı sahipleri için 12 hata](docs/eposta-spam-klasorune-dusuyor-12-hata.md) — SPF, DKIM, DMARC, büyük posta sağlayıcılarının gönderen kuralları ve kontrol listesi
 
 ---
